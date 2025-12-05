@@ -1,0 +1,54 @@
+:root {
+    --primary-green: #28a745;
+    --primary-green-hover: #218838;
+    --primary-green-active: #1e7e34;
+    --text-dark: #212529;
+    --text-muted: #6c757d;
+    --bg-light: #f8f9fa;
+    --white: #ffffff;
+    --gray-light: #e9ecef;
+    --border-color: #dee2e6;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 0.1rem rgba(40, 167, 69, 0.25);
+}
+
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: var(--primary-green-hover);
+    border-color: var(--primary-green-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(40, 167, 69, 0.3);
+}
+
+.btn-success:active {
+    background-color: var(--primary-green-active);
+    border-color: var(--primary-green-active);
+    transform: translateY(0);
+}
+
+a {
+    color: var(--primary-green);
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--primary-green-hover);
+}
+
+.form-label {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
